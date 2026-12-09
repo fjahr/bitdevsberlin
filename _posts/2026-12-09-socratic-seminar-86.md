@@ -85,6 +85,7 @@ Thanks to [Nummyx](https://nummyx.com) and [Nadanada](https://nadanada.me) for s
 ### bitcoin-dev
 
 - [BIP Editors renewed discussion](https://groups.google.com/g/bitcoindev/c/zCmHEGbCADQ/m/0nXgyto-AQAJ)
+- [RegScript: Flexible PQ Script Successor](https://groups.google.com/g/bitcoindev/c/KV95p3uu6xY/m/liVW-F8gCgAJ)
 - [Tripwire BIP draft](https://groups.google.com/g/bitcoindev/c/o0fF8tYMU8c)
 - [NestedMuSig2: Recursive MuSig2 for BIP340-compatible Signature](https://groups.google.com/g/bitcoindev/c/eSgxP8NmEnA)
 
