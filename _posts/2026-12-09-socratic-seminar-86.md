@@ -16,6 +16,7 @@ Thanks to [Nummyx](https://nummyx.com) and [Nadanada](https://nadanada.me) for s
 - [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/)
 - [P-521: Research Brief](https://bitdevs.magicinternetmath.com/content/p521)
 - [Practial Quantum Safe Bitcoin](https://github.com/EspressoSystems/PQSB/blob/main/Paper/introspection-pqsb.pdf)
+- [PQSB interactive explainer](https://quantum.espressosys.com/bitcoin/)
 - [PQSB PoC on Bitcoin Core](https://github.com/bitcoin/bitcoin/pull/37113)
 - [Post-Quantum Bitcoin by Fireblocks](https://www.fireblocks.com/blog/post-quantum-bitcoin-pqb-launch)
 - [A Layered-Ring Few-Time Signature for Stateless Hash-Based Signatures](https://github.com/judeallred/layered-ring-hash-signatures-for-dummies/blob/main/annotated/ring-fts-annotated.pdf)
